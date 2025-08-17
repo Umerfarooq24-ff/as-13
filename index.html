@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FoodFun</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+
+    /* Navbar */
+    .head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      background: rgba(255,255,255,0.95);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo img {
+      height: 50px;
+    }
+
+    .hd2 ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .hd2 ul li {
+      cursor: pointer;
+      padding: 5px 10px;
+      font-size: 16px;
+      color: #333;
+      transition: color 0.3s, border-bottom 0.3s;
+    }
+
+    .hd2 ul li:hover {
+      border-bottom: 2px solid #f1c40f;
+      color: #f1c40f;
+    }
+
+    /* Hero section */
+    .hero {
+      background-image: url('img/banner-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      text-align: center;
+      padding-top: 100px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      color: #e1b307;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .hero h1:hover {
+      color: #f9d506;
+      transform: scale(1.05);
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      transition: color 0.3s;
+    }
+
+    .hero p:hover {
+      color: #f1c40f;
+    }
+
+    .hero .btn {
+      padding: 12px 25px;
+      background-color: #f1c40f;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .hero .btn:hover {
+      color: #e1b307;
+      background-color: transparent;
+      border: 2px solid #e1b307;
+    }
+
+    /* Welcome section */
+    .hd3 {
+      background-color: #fff;
+      padding: 100px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .hd3 img {
+      width: 45%;
+      height: auto;
+    }
+
+    .hd3-text {
+      width: 50%;
+    }
+
+    .hd3-text h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      color:#f1c40f;
+      transition: color 0.3s;
+    }
+
+    .hd3-text h1:hover {
+       
+       color: #555;
+    }
+
+    .hd3-text p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="head">
+    <div class="logo">
+      <img src="img/logo.png (1).webp" alt="Logo" />
+    </div>
+    <div class="hd2">
+      <ul>
+        <li>Home</li>
+        <li>Pages</li>
+        <li>Contact</li>
+        <li>About</li>
+        <li>Blog</li>
+        <li>Menu</li>
+        <li>Elements</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Welcome to FoodFun</h1>
+    <p>Delicious Food & Best Quality Service</p>
+    <a href="#" class="btn">Book a Table</a>
+  </div>
+
+  <!-- Welcome Section -->
+  <div class="hd3">
+    <img src="img/welcome-bg.png.webp" alt="Welcome Image">
+    <div class="hd3-text">
+      <h1>Welcome to Food Fun</h1>
+      <p>
+        Created god gathered don't you yielding herb you had. And isn't, god was saw. Dominion. 
+        Great sixth for in unto was. Open can't tree am waters brought. Divide after there. Was.
+        <br><br>
+        Created god gathered don't you yielding herb you had. And isn't, god was saw. Dominion. 
+        Great sixth for in unto was. Open can't tree waters brought. Divide after there. Was. 
+        Created god gathered don't you yielding herb you had. And isn't god.
+      </p>
+    </div>
+  </div>
+  
+  <div class="ma2">
+    
+  </div>
+
+</body>
+</html>
+
+
+
+
